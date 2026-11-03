@@ -14,7 +14,8 @@ Third-year Software Engineering student at ITMO University
 
 ---
 
-I build backend services and developer tools with on .NET. I enjoy exploring how things work, finding useful problems to solve, and turning ideas into practical projects.
+I build backend services and developer tools on .NET. I enjoy exploring how things work, finding useful problems to solve, and turning ideas into practical projects.
+
 ## Stack
 
 <p>
@@ -28,6 +29,15 @@ I build backend services and developer tools with on .NET. I enjoy exploring how
 </p>
 
 ## Selected projects
+
+### [FaultSweep](https://github.com/danieloileinik/fault-sweep)
+
+A fluent API library for idempotency testing of .NET handlers. It injects crashes at every database and broker effect, redelivers and duplicates requests, and checks that the final state matches a clean single delivery.
+
+- Adapters for PostgreSQL, Redis, Kafka, MongoDB, and MediatR; no changes to application code.
+- Compact failure reports with a minimal scenario, scenario replay, and generated xUnit regression tests.
+
+<sub>C# · .NET 10 · PostgreSQL · Redis · Kafka · MongoDB · MediatR · xUnit · Testcontainers</sub>
 
 ### [Workflow Scheduler](https://github.com/danieloileinik/workflow-scheduler)
 
