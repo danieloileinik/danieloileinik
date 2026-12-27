@@ -2,7 +2,7 @@
 
 Third-year Software Engineering student at ITMO University. I build backend services and developer tools on .NET. I enjoy exploring how things work, finding useful problems to solve, and turning ideas into practical projects.
 
-**Open to backend internships in Saint Petersburg or remote.** [Email me](mailto:YOUR_EMAIL)
+**Open to backend internships in Saint Petersburg or remote.** [Email me](mailto:dnloeinik@gmail.com)
 
 <p>
   <img src="assets/stack-csharp.svg" height="32" alt="C#" />
