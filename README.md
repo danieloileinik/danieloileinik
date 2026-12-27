@@ -1,43 +1,35 @@
-<div align="center">
+<p><img src="assets/banner.svg" width="100%" alt="Daniil Oleinic, C# and .NET backend developer" /></p>
 
-# Daniil Oleinic
+Third-year Software Engineering student at ITMO University. I build backend services and developer tools on .NET. I enjoy exploring how things work, finding useful problems to solve, and turning ideas into practical projects.
 
-**C# / .NET Backend Developer**
-
-Third-year Software Engineering student at ITMO University
-
-[Email](mailto:dnloeinik@gmail.com) · [Projects](#selected-projects)
-
-**Open to backend internships · Saint Petersburg or remote**
-
-</div>
-
----
-
-I build backend services and developer tools on .NET. I enjoy exploring how things work, finding useful problems to solve, and turning ideas into practical projects.
-
-## Stack
+**Open to backend internships in Saint Petersburg or remote.** [Email me](mailto:YOUR_EMAIL)
 
 <p>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square" alt="gRPC" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&amp;logo=redis&amp;logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&amp;logo=apachekafka&amp;logoColor=white" alt="Apache Kafka" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="assets/stack-csharp.svg" height="32" alt="C#" />
+  <img src="assets/stack-net.svg" height="32" alt=".NET" />
+  <img src="assets/stack-grpc.svg" height="32" alt="gRPC" />
+  <img src="assets/stack-postgresql.svg" height="32" alt="PostgreSQL" />
+  <img src="assets/stack-redis.svg" height="32" alt="Redis" />
+  <img src="assets/stack-apache-kafka.svg" height="32" alt="Apache Kafka" />
+  <img src="assets/stack-docker.svg" height="32" alt="Docker" />
 </p>
 
 ## Selected projects
+
+<a href="https://github.com/danieloileinik/fault-sweep"><img src="assets/fault-sweep.svg" width="380" align="right" alt="Example sweep: 5 of 7 scenarios failed, 150 points instead of the expected 125" /></a>
 
 ### [FaultSweep](https://github.com/danieloileinik/fault-sweep)
 
 A fluent API library for idempotency testing of .NET handlers. It injects crashes at every database and broker effect, redelivers and duplicates requests, and checks that the final state matches a clean single delivery.
 
-- Adapters for PostgreSQL, Redis, Kafka, MongoDB, and MediatR; no changes to application code.
-- Compact failure reports with a minimal scenario, scenario replay, and generated xUnit regression tests.
+- Adapters for PostgreSQL, Redis, Kafka, MongoDB, and HTTP; runs MediatR handlers too.
+- Compact failure reports, scenario replay, and generated xUnit regression tests.
 
-<sub>C# · .NET 10 · PostgreSQL · Redis · Kafka · MongoDB · MediatR · xUnit · Testcontainers</sub>
+<sub>C#, .NET 11, PostgreSQL, Redis, Kafka, MongoDB, xUnit</sub>
+
+<br clear="all" />
+
+<a href="https://github.com/danieloileinik/workflow-scheduler"><img src="assets/workflow-scheduler.svg" width="380" align="right" alt="Shipping fails, so the scheduler refunds the payment and releases the stock" /></a>
 
 ### [Workflow Scheduler](https://github.com/danieloileinik/workflow-scheduler)
 
@@ -46,16 +38,24 @@ A business-process orchestrator that coordinates steps across services: sends co
 - Client and Worker SDKs, plus a runnable order-processing demo.
 - Unit, integration, and end-to-end tests; k6 workloads for load testing.
 
-<sub>C# · .NET 10 · gRPC · PostgreSQL · Kafka · Redis · Testcontainers · k6</sub>
+<sub>C#, .NET 10, gRPC, PostgreSQL, Kafka, Redis, Testcontainers, k6</sub>
+
+<br clear="all" />
+
+<a href="https://github.com/danieloileinik/grpc-safety-analyzers"><img src="assets/grpc-safety-analyzers.svg" width="380" align="right" alt="GRPC001 warns that a call has no deadline, and the fix adds one" /></a>
 
 ### [gRPC Safety Analyzers](https://github.com/danieloileinik/grpc-safety-analyzers)
 
-A Roslyn analyzer that catches gRPC call-safety issues during compilation, before running the application.
+A Roslyn analyzer that catches gRPC call-safety issues while you type and build, before running the application.
 
-- Four rules covering missing deadlines, deadline propagation, and retry or hedging policies without an overall deadline or declared idempotency.
-- Uses client configuration and `.proto` contracts to identify confirmed violations; unresolved inputs remain unknown.
+- 21 rules, 16 of them with an automatic IDE fix: missing deadlines, lost cancellation, leaked streams, and unsafe retry policies.
+- Supports generated clients and code-first contracts; adds no runtime dependency.
 
-<sub>C# · Roslyn · gRPC · Protocol Buffers</sub>
+<sub>C#, Roslyn, gRPC, Protocol Buffers</sub>
+
+<br clear="all" />
+
+<a href="https://github.com/danieloileinik/conversion-reporter"><img src="assets/conversion-reporter.svg" width="380" align="right" alt="100 views and 10 payments give a ratio of 10.0" /></a>
 
 ### [Conversion Reporter](https://github.com/danieloileinik/conversion-reporter)
 
@@ -64,4 +64,6 @@ An event-driven service that records views and payments, calculates report ratio
 - Kafka commands, Redis caching, and idempotent command processing.
 - Transactional outbox for publishing events, with delivery retries and configurable quarantine.
 
-<sub>C# · .NET 10 · gRPC · PostgreSQL · Kafka · Redis</sub>
+<sub>C#, .NET 10, gRPC, PostgreSQL, Kafka, Redis</sub>
+
+<br clear="all" />
